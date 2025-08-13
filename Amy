@@ -1,0 +1,123 @@
+<!DOCTYPE html><html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ekhayalam Vacation</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            scroll-behavior: smooth;
+            background-color: #fffbea;
+        }
+        header {
+            background: linear-gradient(to right, #ffcc00, #00bfff);
+            color: white;
+            text-align: center;
+            padding: 2rem 1rem;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+        header p {
+            font-size: 1.2rem;
+        }
+        nav {
+            background: #ffcc00;
+            padding: 0.5rem;
+            text-align: center;
+        }
+        nav a {
+            color: #000;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+        section {
+            padding: 2rem 1rem;
+            max-width: 1000px;
+            margin: auto;
+        }
+        h2 {
+            color: #00bfff;
+            margin-bottom: 1rem;
+        }
+        .destinations {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1rem;
+        }
+        .destination {
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            overflow: hidden;
+            background: white;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        .destination img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        .destination p {
+            padding: 0.5rem;
+            font-size: 0.95rem;
+        }
+        .cta {
+            background: #00bfff;
+            color: white;
+            text-align: center;
+            padding: 1.5rem 1rem;
+            border-radius: 10px;
+            margin-top: 2rem;
+        }
+        .cta a {
+            display: inline-block;
+            background: #ffcc00;
+            color: #000;
+            padding: 0.75rem 1.5rem;
+            font-weight: bold;
+            border-radius: 5px;
+            text-decoration: none;
+        }
+        footer {
+            text-align: center;
+            padding: 1rem;
+            background: #00bfff;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Ekhayalam Vacation</h1>
+        <p>Mid-Week Specials, Group Discounts & International Getaways!</p>
+    </header>
+    <nav>
+        <a href="#destinations">Destinations</a>
+        <a href="#offers">Special Offers</a>
+        <a href="#contact">Contact</a>
+    </nav><section id="destinations">
+    <h2>Popular Destinations</h2>
+    <div class="destinations">
+        <div class="destination">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/f/f6/Durban_Beachfront.jpg" alt="Durban Beach">
+            <p>Relax on Durban's golden beaches with amazing mid-week rates.</p>
+        </div>
+        <div class="destination">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/Table_Mountain_from_Bloubergstrand.jpg" alt="Cape Town">
+            <p>Discover Cape Town's beauty – Table Mountain, beaches, and culture.</p>
+        </div>
+        <div class="destination">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/d/d0/Maldives_Beach.jpg" alt="International Getaway">
+            <p>Escape to paradise with our affordable international packages.</p>
+        </div>
+    </div>
+</section>
+
+<section id="offers">
+    <h2>Special Offers</h2>
+    <p>💛 Save up to <strong>
+
